@@ -9,175 +9,71 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as AuthRouteImport } from './routes/auth'
-import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as AuthenticatedWastageRouteImport } from './routes/_authenticated/wastage'
-import { Route as AuthenticatedVendorsRouteImport } from './routes/_authenticated/vendors'
-import { Route as AuthenticatedUdiRegistrationRouteImport } from './routes/_authenticated/udi-registration'
-import { Route as AuthenticatedTraceabilityRouteImport } from './routes/_authenticated/traceability'
-import { Route as AuthenticatedStockRouteImport } from './routes/_authenticated/stock'
-import { Route as AuthenticatedSettingsRouteImport } from './routes/_authenticated/settings'
-import { Route as AuthenticatedRolesRouteImport } from './routes/_authenticated/roles'
-import { Route as AuthenticatedReportsRouteImport } from './routes/_authenticated/reports'
-import { Route as AuthenticatedRegisterUdiRouteImport } from './routes/_authenticated/register-udi'
-import { Route as AuthenticatedRawMaterialsRouteImport } from './routes/_authenticated/raw-materials'
-import { Route as AuthenticatedProductsRouteImport } from './routes/_authenticated/products'
-import { Route as AuthenticatedProductionPlanningRouteImport } from './routes/_authenticated/production-planning'
-import { Route as AuthenticatedProductionNewRouteImport } from './routes/_authenticated/production-new'
-import { Route as AuthenticatedProductionRouteImport } from './routes/_authenticated/production'
-import { Route as AuthenticatedPartsRouteImport } from './routes/_authenticated/parts'
-import { Route as AuthenticatedOtherItemsRouteImport } from './routes/_authenticated/other-items'
-import { Route as AuthenticatedInspectionFormTemplateRouteImport } from './routes/_authenticated/inspection-form-template'
-import { Route as AuthenticatedEquipmentNewRouteImport } from './routes/_authenticated/equipment-new'
-import { Route as AuthenticatedEquipmentRouteImport } from './routes/_authenticated/equipment'
-import { Route as AuthenticatedEnquireSerialRouteImport } from './routes/_authenticated/enquire-serial'
-import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
-import { Route as AuthenticatedBatchRecallRouteImport } from './routes/_authenticated/batch-recall'
+import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
+import { Route as AuthRouteImport } from './routes/auth'
 import { Route as AuthenticatedAlertsRouteImport } from './routes/_authenticated/alerts'
-import { Route as AuthenticatedRolesTrainingRouteImport } from './routes/_authenticated/roles.training'
-import { Route as AuthenticatedRolesEmployeesRouteImport } from './routes/_authenticated/roles.employees'
-import { Route as AuthenticatedProductsBomIdRouteImport } from './routes/_authenticated/products-bom.$id'
-import { Route as AuthenticatedProductInspectionProductIdRouteImport } from './routes/_authenticated/product-inspection.$productId'
-import { Route as AuthenticatedInspectionFormBatchIdRouteImport } from './routes/_authenticated/inspection-form.$batchId'
-import { Route as AuthenticatedEquipmentEditIdRouteImport } from './routes/_authenticated/equipment-edit.$id'
+import { Route as AuthenticatedBatchRecallRouteImport } from './routes/_authenticated/batch-recall'
+import { Route as AuthenticatedCustomersRouteImport } from './routes/_authenticated/customers'
+import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
+import { Route as AuthenticatedDeliveryRouteImport } from './routes/_authenticated/delivery'
+import { Route as AuthenticatedEnquireSerialRouteImport } from './routes/_authenticated/enquire-serial'
+import { Route as AuthenticatedEquipmentRouteImport } from './routes/_authenticated/equipment'
+import { Route as AuthenticatedEquipmentNewRouteImport } from './routes/_authenticated/equipment-new'
+import { Route as AuthenticatedInspectionFormTemplateRouteImport } from './routes/_authenticated/inspection-form-template'
+import { Route as AuthenticatedNewShipmentRouteImport } from './routes/_authenticated/new-shipment'
+import { Route as AuthenticatedOtherItemsRouteImport } from './routes/_authenticated/other-items'
+import { Route as AuthenticatedPartsRouteImport } from './routes/_authenticated/parts'
+import { Route as AuthenticatedProductionRouteImport } from './routes/_authenticated/production'
+import { Route as AuthenticatedProductionNewRouteImport } from './routes/_authenticated/production-new'
+import { Route as AuthenticatedProductionPlanningRouteImport } from './routes/_authenticated/production-planning'
+import { Route as AuthenticatedProductsRouteImport } from './routes/_authenticated/products'
+import { Route as AuthenticatedRawMaterialsRouteImport } from './routes/_authenticated/raw-materials'
+import { Route as AuthenticatedRegisterUdiRouteImport } from './routes/_authenticated/register-udi'
+import { Route as AuthenticatedReportsRouteImport } from './routes/_authenticated/reports'
+import { Route as AuthenticatedRolesRouteImport } from './routes/_authenticated/roles'
+import { Route as AuthenticatedSettingsRouteImport } from './routes/_authenticated/settings'
+import { Route as AuthenticatedStockRouteImport } from './routes/_authenticated/stock'
+import { Route as AuthenticatedTraceabilityRouteImport } from './routes/_authenticated/traceability'
+import { Route as AuthenticatedUdiRegistrationRouteImport } from './routes/_authenticated/udi-registration'
+import { Route as AuthenticatedVendorsRouteImport } from './routes/_authenticated/vendors'
+import { Route as AuthenticatedWastageRouteImport } from './routes/_authenticated/wastage'
 import { Route as AuthenticatedEquipmentDetailIdRouteImport } from './routes/_authenticated/equipment-detail.$id'
-import { Route as AuthenticatedStockHistoryTypeIdRouteImport } from './routes/_authenticated/stock-history.$type.$id'
-import { Route as AuthenticatedRolesTrainingNewRouteImport } from './routes/_authenticated/roles.training.new'
-import { Route as AuthenticatedRolesTrainingIdRouteImport } from './routes/_authenticated/roles.training.$id'
-import { Route as AuthenticatedRolesEmployeesNewRouteImport } from './routes/_authenticated/roles.employees.new'
+import { Route as AuthenticatedEquipmentEditIdRouteImport } from './routes/_authenticated/equipment-edit.$id'
+import { Route as AuthenticatedInspectionFormBatchIdRouteImport } from './routes/_authenticated/inspection-form.$batchId'
+import { Route as AuthenticatedProductInspectionProductIdRouteImport } from './routes/_authenticated/product-inspection.$productId'
+import { Route as AuthenticatedProductsBomIdRouteImport } from './routes/_authenticated/products-bom.$id'
+import { Route as AuthenticatedRolesEmployeesRouteImport } from './routes/_authenticated/roles.employees'
+import { Route as AuthenticatedRolesTrainingRouteImport } from './routes/_authenticated/roles.training'
+import { Route as AuthenticatedShipmentDispatchIdRouteImport } from './routes/_authenticated/shipment-dispatch.$id'
+import { Route as AuthenticatedShipmentIdRouteImport } from './routes/_authenticated/shipment.$id'
 import { Route as AuthenticatedRolesEmployeesIdRouteImport } from './routes/_authenticated/roles.employees.$id'
-import { Route as AuthenticatedRolesTrainingPerformanceRecordIdRouteImport } from './routes/_authenticated/roles.training.performance.$recordId'
-import { Route as AuthenticatedRolesTrainingIdPerformanceRouteImport } from './routes/_authenticated/roles.training.$id.performance'
-import { Route as AuthenticatedRolesTrainingIdEditRouteImport } from './routes/_authenticated/roles.training.$id.edit'
+import { Route as AuthenticatedRolesEmployeesNewRouteImport } from './routes/_authenticated/roles.employees.new'
+import { Route as AuthenticatedRolesTrainingIdRouteImport } from './routes/_authenticated/roles.training.$id'
+import { Route as AuthenticatedRolesTrainingNewRouteImport } from './routes/_authenticated/roles.training.new'
+import { Route as AuthenticatedStockHistoryTypeIdRouteImport } from './routes/_authenticated/stock-history.$type.$id'
 import { Route as AuthenticatedRolesEmployeesIdEditRouteImport } from './routes/_authenticated/roles.employees.$id.edit'
+import { Route as AuthenticatedRolesTrainingIdEditRouteImport } from './routes/_authenticated/roles.training.$id.edit'
+import { Route as AuthenticatedRolesTrainingIdPerformanceRouteImport } from './routes/_authenticated/roles.training.$id.performance'
+import { Route as AuthenticatedRolesTrainingPerformanceRecordIdRouteImport } from './routes/_authenticated/roles.training.performance.$recordId'
 
-const AuthRoute = AuthRouteImport.update({
-  id: '/auth',
-  path: '/auth',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
   id: '/_authenticated',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AuthenticatedWastageRoute = AuthenticatedWastageRouteImport.update({
-  id: '/wastage',
-  path: '/wastage',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedVendorsRoute = AuthenticatedVendorsRouteImport.update({
-  id: '/vendors',
-  path: '/vendors',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedUdiRegistrationRoute =
-  AuthenticatedUdiRegistrationRouteImport.update({
-    id: '/udi-registration',
-    path: '/udi-registration',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedTraceabilityRoute =
-  AuthenticatedTraceabilityRouteImport.update({
-    id: '/traceability',
-    path: '/traceability',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedStockRoute = AuthenticatedStockRouteImport.update({
-  id: '/stock',
-  path: '/stock',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedSettingsRoute = AuthenticatedSettingsRouteImport.update({
-  id: '/settings',
-  path: '/settings',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedRolesRoute = AuthenticatedRolesRouteImport.update({
-  id: '/roles',
-  path: '/roles',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedReportsRoute = AuthenticatedReportsRouteImport.update({
-  id: '/reports',
-  path: '/reports',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedRegisterUdiRoute =
-  AuthenticatedRegisterUdiRouteImport.update({
-    id: '/register-udi',
-    path: '/register-udi',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedRawMaterialsRoute =
-  AuthenticatedRawMaterialsRouteImport.update({
-    id: '/raw-materials',
-    path: '/raw-materials',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedProductsRoute = AuthenticatedProductsRouteImport.update({
-  id: '/products',
-  path: '/products',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedProductionPlanningRoute =
-  AuthenticatedProductionPlanningRouteImport.update({
-    id: '/production-planning',
-    path: '/production-planning',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedProductionNewRoute =
-  AuthenticatedProductionNewRouteImport.update({
-    id: '/production-new',
-    path: '/production-new',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedProductionRoute = AuthenticatedProductionRouteImport.update({
-  id: '/production',
-  path: '/production',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedPartsRoute = AuthenticatedPartsRouteImport.update({
-  id: '/parts',
-  path: '/parts',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedOtherItemsRoute = AuthenticatedOtherItemsRouteImport.update({
-  id: '/other-items',
-  path: '/other-items',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedInspectionFormTemplateRoute =
-  AuthenticatedInspectionFormTemplateRouteImport.update({
-    id: '/inspection-form-template',
-    path: '/inspection-form-template',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedEquipmentNewRoute =
-  AuthenticatedEquipmentNewRouteImport.update({
-    id: '/equipment-new',
-    path: '/equipment-new',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedEquipmentRoute = AuthenticatedEquipmentRouteImport.update({
-  id: '/equipment',
-  path: '/equipment',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedEnquireSerialRoute =
-  AuthenticatedEnquireSerialRouteImport.update({
-    id: '/enquire-serial',
-    path: '/enquire-serial',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedDashboardRoute = AuthenticatedDashboardRouteImport.update({
-  id: '/dashboard',
-  path: '/dashboard',
+const AuthenticatedAlertsRoute = AuthenticatedAlertsRouteImport.update({
+  id: '/alerts',
+  path: '/alerts',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 const AuthenticatedBatchRecallRoute =
@@ -186,39 +82,140 @@ const AuthenticatedBatchRecallRoute =
     path: '/batch-recall',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedAlertsRoute = AuthenticatedAlertsRouteImport.update({
-  id: '/alerts',
-  path: '/alerts',
+const AuthenticatedCustomersRoute = AuthenticatedCustomersRouteImport.update({
+  id: '/customers',
+  path: '/customers',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
-const AuthenticatedRolesTrainingRoute =
-  AuthenticatedRolesTrainingRouteImport.update({
-    id: '/training',
-    path: '/training',
-    getParentRoute: () => AuthenticatedRolesRoute,
-  } as any)
-const AuthenticatedRolesEmployeesRoute =
-  AuthenticatedRolesEmployeesRouteImport.update({
-    id: '/employees',
-    path: '/employees',
-    getParentRoute: () => AuthenticatedRolesRoute,
-  } as any)
-const AuthenticatedProductsBomIdRoute =
-  AuthenticatedProductsBomIdRouteImport.update({
-    id: '/products-bom/$id',
-    path: '/products-bom/$id',
+const AuthenticatedDashboardRoute = AuthenticatedDashboardRouteImport.update({
+  id: '/dashboard',
+  path: '/dashboard',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedDeliveryRoute = AuthenticatedDeliveryRouteImport.update({
+  id: '/delivery',
+  path: '/delivery',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedEnquireSerialRoute =
+  AuthenticatedEnquireSerialRouteImport.update({
+    id: '/enquire-serial',
+    path: '/enquire-serial',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedProductInspectionProductIdRoute =
-  AuthenticatedProductInspectionProductIdRouteImport.update({
-    id: '/product-inspection/$productId',
-    path: '/product-inspection/$productId',
+const AuthenticatedEquipmentRoute = AuthenticatedEquipmentRouteImport.update({
+  id: '/equipment',
+  path: '/equipment',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedEquipmentNewRoute =
+  AuthenticatedEquipmentNewRouteImport.update({
+    id: '/equipment-new',
+    path: '/equipment-new',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedInspectionFormBatchIdRoute =
-  AuthenticatedInspectionFormBatchIdRouteImport.update({
-    id: '/inspection-form/$batchId',
-    path: '/inspection-form/$batchId',
+const AuthenticatedInspectionFormTemplateRoute =
+  AuthenticatedInspectionFormTemplateRouteImport.update({
+    id: '/inspection-form-template',
+    path: '/inspection-form-template',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedNewShipmentRoute =
+  AuthenticatedNewShipmentRouteImport.update({
+    id: '/new-shipment',
+    path: '/new-shipment',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedOtherItemsRoute = AuthenticatedOtherItemsRouteImport.update({
+  id: '/other-items',
+  path: '/other-items',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedPartsRoute = AuthenticatedPartsRouteImport.update({
+  id: '/parts',
+  path: '/parts',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedProductionRoute = AuthenticatedProductionRouteImport.update({
+  id: '/production',
+  path: '/production',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedProductionNewRoute =
+  AuthenticatedProductionNewRouteImport.update({
+    id: '/production-new',
+    path: '/production-new',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedProductionPlanningRoute =
+  AuthenticatedProductionPlanningRouteImport.update({
+    id: '/production-planning',
+    path: '/production-planning',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedProductsRoute = AuthenticatedProductsRouteImport.update({
+  id: '/products',
+  path: '/products',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedRawMaterialsRoute =
+  AuthenticatedRawMaterialsRouteImport.update({
+    id: '/raw-materials',
+    path: '/raw-materials',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedRegisterUdiRoute =
+  AuthenticatedRegisterUdiRouteImport.update({
+    id: '/register-udi',
+    path: '/register-udi',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedReportsRoute = AuthenticatedReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedRolesRoute = AuthenticatedRolesRouteImport.update({
+  id: '/roles',
+  path: '/roles',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedSettingsRoute = AuthenticatedSettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedStockRoute = AuthenticatedStockRouteImport.update({
+  id: '/stock',
+  path: '/stock',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedTraceabilityRoute =
+  AuthenticatedTraceabilityRouteImport.update({
+    id: '/traceability',
+    path: '/traceability',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedUdiRegistrationRoute =
+  AuthenticatedUdiRegistrationRouteImport.update({
+    id: '/udi-registration',
+    path: '/udi-registration',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedVendorsRoute = AuthenticatedVendorsRouteImport.update({
+  id: '/vendors',
+  path: '/vendors',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedWastageRoute = AuthenticatedWastageRouteImport.update({
+  id: '/wastage',
+  path: '/wastage',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedEquipmentDetailIdRoute =
+  AuthenticatedEquipmentDetailIdRouteImport.update({
+    id: '/equipment-detail/$id',
+    path: '/equipment-detail/$id',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
 const AuthenticatedEquipmentEditIdRoute =
@@ -227,29 +224,52 @@ const AuthenticatedEquipmentEditIdRoute =
     path: '/equipment-edit/$id',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedEquipmentDetailIdRoute =
-  AuthenticatedEquipmentDetailIdRouteImport.update({
-    id: '/equipment-detail/$id',
-    path: '/equipment-detail/$id',
+const AuthenticatedInspectionFormBatchIdRoute =
+  AuthenticatedInspectionFormBatchIdRouteImport.update({
+    id: '/inspection-form/$batchId',
+    path: '/inspection-form/$batchId',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedStockHistoryTypeIdRoute =
-  AuthenticatedStockHistoryTypeIdRouteImport.update({
-    id: '/stock-history/$type/$id',
-    path: '/stock-history/$type/$id',
+const AuthenticatedProductInspectionProductIdRoute =
+  AuthenticatedProductInspectionProductIdRouteImport.update({
+    id: '/product-inspection/$productId',
+    path: '/product-inspection/$productId',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedRolesTrainingNewRoute =
-  AuthenticatedRolesTrainingNewRouteImport.update({
-    id: '/new',
-    path: '/new',
-    getParentRoute: () => AuthenticatedRolesTrainingRoute,
+const AuthenticatedProductsBomIdRoute =
+  AuthenticatedProductsBomIdRouteImport.update({
+    id: '/products-bom/$id',
+    path: '/products-bom/$id',
+    getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedRolesTrainingIdRoute =
-  AuthenticatedRolesTrainingIdRouteImport.update({
+const AuthenticatedRolesEmployeesRoute =
+  AuthenticatedRolesEmployeesRouteImport.update({
+    id: '/employees',
+    path: '/employees',
+    getParentRoute: () => AuthenticatedRolesRoute,
+  } as any)
+const AuthenticatedRolesTrainingRoute =
+  AuthenticatedRolesTrainingRouteImport.update({
+    id: '/training',
+    path: '/training',
+    getParentRoute: () => AuthenticatedRolesRoute,
+  } as any)
+const AuthenticatedShipmentDispatchIdRoute =
+  AuthenticatedShipmentDispatchIdRouteImport.update({
+    id: '/shipment-dispatch/$id',
+    path: '/shipment-dispatch/$id',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedShipmentIdRoute = AuthenticatedShipmentIdRouteImport.update({
+  id: '/shipment/$id',
+  path: '/shipment/$id',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedRolesEmployeesIdRoute =
+  AuthenticatedRolesEmployeesIdRouteImport.update({
     id: '/$id',
     path: '/$id',
-    getParentRoute: () => AuthenticatedRolesTrainingRoute,
+    getParentRoute: () => AuthenticatedRolesEmployeesRoute,
   } as any)
 const AuthenticatedRolesEmployeesNewRoute =
   AuthenticatedRolesEmployeesNewRouteImport.update({
@@ -257,29 +277,23 @@ const AuthenticatedRolesEmployeesNewRoute =
     path: '/new',
     getParentRoute: () => AuthenticatedRolesEmployeesRoute,
   } as any)
-const AuthenticatedRolesEmployeesIdRoute =
-  AuthenticatedRolesEmployeesIdRouteImport.update({
+const AuthenticatedRolesTrainingIdRoute =
+  AuthenticatedRolesTrainingIdRouteImport.update({
     id: '/$id',
     path: '/$id',
-    getParentRoute: () => AuthenticatedRolesEmployeesRoute,
-  } as any)
-const AuthenticatedRolesTrainingPerformanceRecordIdRoute =
-  AuthenticatedRolesTrainingPerformanceRecordIdRouteImport.update({
-    id: '/performance/$recordId',
-    path: '/performance/$recordId',
     getParentRoute: () => AuthenticatedRolesTrainingRoute,
   } as any)
-const AuthenticatedRolesTrainingIdPerformanceRoute =
-  AuthenticatedRolesTrainingIdPerformanceRouteImport.update({
-    id: '/performance',
-    path: '/performance',
-    getParentRoute: () => AuthenticatedRolesTrainingIdRoute,
+const AuthenticatedRolesTrainingNewRoute =
+  AuthenticatedRolesTrainingNewRouteImport.update({
+    id: '/new',
+    path: '/new',
+    getParentRoute: () => AuthenticatedRolesTrainingRoute,
   } as any)
-const AuthenticatedRolesTrainingIdEditRoute =
-  AuthenticatedRolesTrainingIdEditRouteImport.update({
-    id: '/edit',
-    path: '/edit',
-    getParentRoute: () => AuthenticatedRolesTrainingIdRoute,
+const AuthenticatedStockHistoryTypeIdRoute =
+  AuthenticatedStockHistoryTypeIdRouteImport.update({
+    id: '/stock-history/$type/$id',
+    path: '/stock-history/$type/$id',
+    getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
 const AuthenticatedRolesEmployeesIdEditRoute =
   AuthenticatedRolesEmployeesIdEditRouteImport.update({
@@ -287,17 +301,38 @@ const AuthenticatedRolesEmployeesIdEditRoute =
     path: '/edit',
     getParentRoute: () => AuthenticatedRolesEmployeesIdRoute,
   } as any)
+const AuthenticatedRolesTrainingIdEditRoute =
+  AuthenticatedRolesTrainingIdEditRouteImport.update({
+    id: '/edit',
+    path: '/edit',
+    getParentRoute: () => AuthenticatedRolesTrainingIdRoute,
+  } as any)
+const AuthenticatedRolesTrainingIdPerformanceRoute =
+  AuthenticatedRolesTrainingIdPerformanceRouteImport.update({
+    id: '/performance',
+    path: '/performance',
+    getParentRoute: () => AuthenticatedRolesTrainingIdRoute,
+  } as any)
+const AuthenticatedRolesTrainingPerformanceRecordIdRoute =
+  AuthenticatedRolesTrainingPerformanceRecordIdRouteImport.update({
+    id: '/performance/$recordId',
+    path: '/performance/$recordId',
+    getParentRoute: () => AuthenticatedRolesTrainingRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/auth': typeof AuthRoute
   '/alerts': typeof AuthenticatedAlertsRoute
   '/batch-recall': typeof AuthenticatedBatchRecallRoute
+  '/customers': typeof AuthenticatedCustomersRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
+  '/delivery': typeof AuthenticatedDeliveryRoute
   '/enquire-serial': typeof AuthenticatedEnquireSerialRoute
   '/equipment': typeof AuthenticatedEquipmentRoute
   '/equipment-new': typeof AuthenticatedEquipmentNewRoute
   '/inspection-form-template': typeof AuthenticatedInspectionFormTemplateRoute
+  '/new-shipment': typeof AuthenticatedNewShipmentRoute
   '/other-items': typeof AuthenticatedOtherItemsRoute
   '/parts': typeof AuthenticatedPartsRoute
   '/production': typeof AuthenticatedProductionRoute
@@ -321,6 +356,8 @@ export interface FileRoutesByFullPath {
   '/products-bom/$id': typeof AuthenticatedProductsBomIdRoute
   '/roles/employees': typeof AuthenticatedRolesEmployeesRouteWithChildren
   '/roles/training': typeof AuthenticatedRolesTrainingRouteWithChildren
+  '/shipment-dispatch/$id': typeof AuthenticatedShipmentDispatchIdRoute
+  '/shipment/$id': typeof AuthenticatedShipmentIdRoute
   '/roles/employees/$id': typeof AuthenticatedRolesEmployeesIdRouteWithChildren
   '/roles/employees/new': typeof AuthenticatedRolesEmployeesNewRoute
   '/roles/training/$id': typeof AuthenticatedRolesTrainingIdRouteWithChildren
@@ -336,11 +373,14 @@ export interface FileRoutesByTo {
   '/auth': typeof AuthRoute
   '/alerts': typeof AuthenticatedAlertsRoute
   '/batch-recall': typeof AuthenticatedBatchRecallRoute
+  '/customers': typeof AuthenticatedCustomersRoute
   '/dashboard': typeof AuthenticatedDashboardRoute
+  '/delivery': typeof AuthenticatedDeliveryRoute
   '/enquire-serial': typeof AuthenticatedEnquireSerialRoute
   '/equipment': typeof AuthenticatedEquipmentRoute
   '/equipment-new': typeof AuthenticatedEquipmentNewRoute
   '/inspection-form-template': typeof AuthenticatedInspectionFormTemplateRoute
+  '/new-shipment': typeof AuthenticatedNewShipmentRoute
   '/other-items': typeof AuthenticatedOtherItemsRoute
   '/parts': typeof AuthenticatedPartsRoute
   '/production': typeof AuthenticatedProductionRoute
@@ -364,6 +404,8 @@ export interface FileRoutesByTo {
   '/products-bom/$id': typeof AuthenticatedProductsBomIdRoute
   '/roles/employees': typeof AuthenticatedRolesEmployeesRouteWithChildren
   '/roles/training': typeof AuthenticatedRolesTrainingRouteWithChildren
+  '/shipment-dispatch/$id': typeof AuthenticatedShipmentDispatchIdRoute
+  '/shipment/$id': typeof AuthenticatedShipmentIdRoute
   '/roles/employees/$id': typeof AuthenticatedRolesEmployeesIdRouteWithChildren
   '/roles/employees/new': typeof AuthenticatedRolesEmployeesNewRoute
   '/roles/training/$id': typeof AuthenticatedRolesTrainingIdRouteWithChildren
@@ -381,11 +423,14 @@ export interface FileRoutesById {
   '/auth': typeof AuthRoute
   '/_authenticated/alerts': typeof AuthenticatedAlertsRoute
   '/_authenticated/batch-recall': typeof AuthenticatedBatchRecallRoute
+  '/_authenticated/customers': typeof AuthenticatedCustomersRoute
   '/_authenticated/dashboard': typeof AuthenticatedDashboardRoute
+  '/_authenticated/delivery': typeof AuthenticatedDeliveryRoute
   '/_authenticated/enquire-serial': typeof AuthenticatedEnquireSerialRoute
   '/_authenticated/equipment': typeof AuthenticatedEquipmentRoute
   '/_authenticated/equipment-new': typeof AuthenticatedEquipmentNewRoute
   '/_authenticated/inspection-form-template': typeof AuthenticatedInspectionFormTemplateRoute
+  '/_authenticated/new-shipment': typeof AuthenticatedNewShipmentRoute
   '/_authenticated/other-items': typeof AuthenticatedOtherItemsRoute
   '/_authenticated/parts': typeof AuthenticatedPartsRoute
   '/_authenticated/production': typeof AuthenticatedProductionRoute
@@ -409,6 +454,8 @@ export interface FileRoutesById {
   '/_authenticated/products-bom/$id': typeof AuthenticatedProductsBomIdRoute
   '/_authenticated/roles/employees': typeof AuthenticatedRolesEmployeesRouteWithChildren
   '/_authenticated/roles/training': typeof AuthenticatedRolesTrainingRouteWithChildren
+  '/_authenticated/shipment-dispatch/$id': typeof AuthenticatedShipmentDispatchIdRoute
+  '/_authenticated/shipment/$id': typeof AuthenticatedShipmentIdRoute
   '/_authenticated/roles/employees/$id': typeof AuthenticatedRolesEmployeesIdRouteWithChildren
   '/_authenticated/roles/employees/new': typeof AuthenticatedRolesEmployeesNewRoute
   '/_authenticated/roles/training/$id': typeof AuthenticatedRolesTrainingIdRouteWithChildren
@@ -426,11 +473,14 @@ export interface FileRouteTypes {
     | '/auth'
     | '/alerts'
     | '/batch-recall'
+    | '/customers'
     | '/dashboard'
+    | '/delivery'
     | '/enquire-serial'
     | '/equipment'
     | '/equipment-new'
     | '/inspection-form-template'
+    | '/new-shipment'
     | '/other-items'
     | '/parts'
     | '/production'
@@ -454,6 +504,8 @@ export interface FileRouteTypes {
     | '/products-bom/$id'
     | '/roles/employees'
     | '/roles/training'
+    | '/shipment-dispatch/$id'
+    | '/shipment/$id'
     | '/roles/employees/$id'
     | '/roles/employees/new'
     | '/roles/training/$id'
@@ -469,11 +521,14 @@ export interface FileRouteTypes {
     | '/auth'
     | '/alerts'
     | '/batch-recall'
+    | '/customers'
     | '/dashboard'
+    | '/delivery'
     | '/enquire-serial'
     | '/equipment'
     | '/equipment-new'
     | '/inspection-form-template'
+    | '/new-shipment'
     | '/other-items'
     | '/parts'
     | '/production'
@@ -497,6 +552,8 @@ export interface FileRouteTypes {
     | '/products-bom/$id'
     | '/roles/employees'
     | '/roles/training'
+    | '/shipment-dispatch/$id'
+    | '/shipment/$id'
     | '/roles/employees/$id'
     | '/roles/employees/new'
     | '/roles/training/$id'
@@ -513,11 +570,14 @@ export interface FileRouteTypes {
     | '/auth'
     | '/_authenticated/alerts'
     | '/_authenticated/batch-recall'
+    | '/_authenticated/customers'
     | '/_authenticated/dashboard'
+    | '/_authenticated/delivery'
     | '/_authenticated/enquire-serial'
     | '/_authenticated/equipment'
     | '/_authenticated/equipment-new'
     | '/_authenticated/inspection-form-template'
+    | '/_authenticated/new-shipment'
     | '/_authenticated/other-items'
     | '/_authenticated/parts'
     | '/_authenticated/production'
@@ -541,6 +601,8 @@ export interface FileRouteTypes {
     | '/_authenticated/products-bom/$id'
     | '/_authenticated/roles/employees'
     | '/_authenticated/roles/training'
+    | '/_authenticated/shipment-dispatch/$id'
+    | '/_authenticated/shipment/$id'
     | '/_authenticated/roles/employees/$id'
     | '/_authenticated/roles/employees/new'
     | '/_authenticated/roles/training/$id'
@@ -560,11 +622,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/auth': {
-      id: '/auth'
-      path: '/auth'
-      fullPath: '/auth'
-      preLoaderRoute: typeof AuthRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_authenticated': {
@@ -574,158 +636,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/wastage': {
-      id: '/_authenticated/wastage'
-      path: '/wastage'
-      fullPath: '/wastage'
-      preLoaderRoute: typeof AuthenticatedWastageRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/vendors': {
-      id: '/_authenticated/vendors'
-      path: '/vendors'
-      fullPath: '/vendors'
-      preLoaderRoute: typeof AuthenticatedVendorsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/udi-registration': {
-      id: '/_authenticated/udi-registration'
-      path: '/udi-registration'
-      fullPath: '/udi-registration'
-      preLoaderRoute: typeof AuthenticatedUdiRegistrationRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/traceability': {
-      id: '/_authenticated/traceability'
-      path: '/traceability'
-      fullPath: '/traceability'
-      preLoaderRoute: typeof AuthenticatedTraceabilityRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/stock': {
-      id: '/_authenticated/stock'
-      path: '/stock'
-      fullPath: '/stock'
-      preLoaderRoute: typeof AuthenticatedStockRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/settings': {
-      id: '/_authenticated/settings'
-      path: '/settings'
-      fullPath: '/settings'
-      preLoaderRoute: typeof AuthenticatedSettingsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/roles': {
-      id: '/_authenticated/roles'
-      path: '/roles'
-      fullPath: '/roles'
-      preLoaderRoute: typeof AuthenticatedRolesRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/reports': {
-      id: '/_authenticated/reports'
-      path: '/reports'
-      fullPath: '/reports'
-      preLoaderRoute: typeof AuthenticatedReportsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/register-udi': {
-      id: '/_authenticated/register-udi'
-      path: '/register-udi'
-      fullPath: '/register-udi'
-      preLoaderRoute: typeof AuthenticatedRegisterUdiRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/raw-materials': {
-      id: '/_authenticated/raw-materials'
-      path: '/raw-materials'
-      fullPath: '/raw-materials'
-      preLoaderRoute: typeof AuthenticatedRawMaterialsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/products': {
-      id: '/_authenticated/products'
-      path: '/products'
-      fullPath: '/products'
-      preLoaderRoute: typeof AuthenticatedProductsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/production-planning': {
-      id: '/_authenticated/production-planning'
-      path: '/production-planning'
-      fullPath: '/production-planning'
-      preLoaderRoute: typeof AuthenticatedProductionPlanningRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/production-new': {
-      id: '/_authenticated/production-new'
-      path: '/production-new'
-      fullPath: '/production-new'
-      preLoaderRoute: typeof AuthenticatedProductionNewRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/production': {
-      id: '/_authenticated/production'
-      path: '/production'
-      fullPath: '/production'
-      preLoaderRoute: typeof AuthenticatedProductionRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/parts': {
-      id: '/_authenticated/parts'
-      path: '/parts'
-      fullPath: '/parts'
-      preLoaderRoute: typeof AuthenticatedPartsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/other-items': {
-      id: '/_authenticated/other-items'
-      path: '/other-items'
-      fullPath: '/other-items'
-      preLoaderRoute: typeof AuthenticatedOtherItemsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/inspection-form-template': {
-      id: '/_authenticated/inspection-form-template'
-      path: '/inspection-form-template'
-      fullPath: '/inspection-form-template'
-      preLoaderRoute: typeof AuthenticatedInspectionFormTemplateRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/equipment-new': {
-      id: '/_authenticated/equipment-new'
-      path: '/equipment-new'
-      fullPath: '/equipment-new'
-      preLoaderRoute: typeof AuthenticatedEquipmentNewRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/equipment': {
-      id: '/_authenticated/equipment'
-      path: '/equipment'
-      fullPath: '/equipment'
-      preLoaderRoute: typeof AuthenticatedEquipmentRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/enquire-serial': {
-      id: '/_authenticated/enquire-serial'
-      path: '/enquire-serial'
-      fullPath: '/enquire-serial'
-      preLoaderRoute: typeof AuthenticatedEnquireSerialRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/dashboard': {
-      id: '/_authenticated/dashboard'
-      path: '/dashboard'
-      fullPath: '/dashboard'
-      preLoaderRoute: typeof AuthenticatedDashboardRouteImport
+    '/_authenticated/alerts': {
+      id: '/_authenticated/alerts'
+      path: '/alerts'
+      fullPath: '/alerts'
+      preLoaderRoute: typeof AuthenticatedAlertsRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/batch-recall': {
@@ -735,53 +657,172 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedBatchRecallRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/alerts': {
-      id: '/_authenticated/alerts'
-      path: '/alerts'
-      fullPath: '/alerts'
-      preLoaderRoute: typeof AuthenticatedAlertsRouteImport
+    '/_authenticated/customers': {
+      id: '/_authenticated/customers'
+      path: '/customers'
+      fullPath: '/customers'
+      preLoaderRoute: typeof AuthenticatedCustomersRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/roles/training': {
-      id: '/_authenticated/roles/training'
-      path: '/training'
-      fullPath: '/roles/training'
-      preLoaderRoute: typeof AuthenticatedRolesTrainingRouteImport
-      parentRoute: typeof AuthenticatedRolesRoute
-    }
-    '/_authenticated/roles/employees': {
-      id: '/_authenticated/roles/employees'
-      path: '/employees'
-      fullPath: '/roles/employees'
-      preLoaderRoute: typeof AuthenticatedRolesEmployeesRouteImport
-      parentRoute: typeof AuthenticatedRolesRoute
-    }
-    '/_authenticated/products-bom/$id': {
-      id: '/_authenticated/products-bom/$id'
-      path: '/products-bom/$id'
-      fullPath: '/products-bom/$id'
-      preLoaderRoute: typeof AuthenticatedProductsBomIdRouteImport
+    '/_authenticated/dashboard': {
+      id: '/_authenticated/dashboard'
+      path: '/dashboard'
+      fullPath: '/dashboard'
+      preLoaderRoute: typeof AuthenticatedDashboardRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/product-inspection/$productId': {
-      id: '/_authenticated/product-inspection/$productId'
-      path: '/product-inspection/$productId'
-      fullPath: '/product-inspection/$productId'
-      preLoaderRoute: typeof AuthenticatedProductInspectionProductIdRouteImport
+    '/_authenticated/delivery': {
+      id: '/_authenticated/delivery'
+      path: '/delivery'
+      fullPath: '/delivery'
+      preLoaderRoute: typeof AuthenticatedDeliveryRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/inspection-form/$batchId': {
-      id: '/_authenticated/inspection-form/$batchId'
-      path: '/inspection-form/$batchId'
-      fullPath: '/inspection-form/$batchId'
-      preLoaderRoute: typeof AuthenticatedInspectionFormBatchIdRouteImport
+    '/_authenticated/enquire-serial': {
+      id: '/_authenticated/enquire-serial'
+      path: '/enquire-serial'
+      fullPath: '/enquire-serial'
+      preLoaderRoute: typeof AuthenticatedEnquireSerialRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/equipment-edit/$id': {
-      id: '/_authenticated/equipment-edit/$id'
-      path: '/equipment-edit/$id'
-      fullPath: '/equipment-edit/$id'
-      preLoaderRoute: typeof AuthenticatedEquipmentEditIdRouteImport
+    '/_authenticated/equipment': {
+      id: '/_authenticated/equipment'
+      path: '/equipment'
+      fullPath: '/equipment'
+      preLoaderRoute: typeof AuthenticatedEquipmentRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/equipment-new': {
+      id: '/_authenticated/equipment-new'
+      path: '/equipment-new'
+      fullPath: '/equipment-new'
+      preLoaderRoute: typeof AuthenticatedEquipmentNewRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/inspection-form-template': {
+      id: '/_authenticated/inspection-form-template'
+      path: '/inspection-form-template'
+      fullPath: '/inspection-form-template'
+      preLoaderRoute: typeof AuthenticatedInspectionFormTemplateRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/new-shipment': {
+      id: '/_authenticated/new-shipment'
+      path: '/new-shipment'
+      fullPath: '/new-shipment'
+      preLoaderRoute: typeof AuthenticatedNewShipmentRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/other-items': {
+      id: '/_authenticated/other-items'
+      path: '/other-items'
+      fullPath: '/other-items'
+      preLoaderRoute: typeof AuthenticatedOtherItemsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/parts': {
+      id: '/_authenticated/parts'
+      path: '/parts'
+      fullPath: '/parts'
+      preLoaderRoute: typeof AuthenticatedPartsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/production': {
+      id: '/_authenticated/production'
+      path: '/production'
+      fullPath: '/production'
+      preLoaderRoute: typeof AuthenticatedProductionRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/production-new': {
+      id: '/_authenticated/production-new'
+      path: '/production-new'
+      fullPath: '/production-new'
+      preLoaderRoute: typeof AuthenticatedProductionNewRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/production-planning': {
+      id: '/_authenticated/production-planning'
+      path: '/production-planning'
+      fullPath: '/production-planning'
+      preLoaderRoute: typeof AuthenticatedProductionPlanningRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/products': {
+      id: '/_authenticated/products'
+      path: '/products'
+      fullPath: '/products'
+      preLoaderRoute: typeof AuthenticatedProductsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/raw-materials': {
+      id: '/_authenticated/raw-materials'
+      path: '/raw-materials'
+      fullPath: '/raw-materials'
+      preLoaderRoute: typeof AuthenticatedRawMaterialsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/register-udi': {
+      id: '/_authenticated/register-udi'
+      path: '/register-udi'
+      fullPath: '/register-udi'
+      preLoaderRoute: typeof AuthenticatedRegisterUdiRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/reports': {
+      id: '/_authenticated/reports'
+      path: '/reports'
+      fullPath: '/reports'
+      preLoaderRoute: typeof AuthenticatedReportsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/roles': {
+      id: '/_authenticated/roles'
+      path: '/roles'
+      fullPath: '/roles'
+      preLoaderRoute: typeof AuthenticatedRolesRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/settings': {
+      id: '/_authenticated/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof AuthenticatedSettingsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/stock': {
+      id: '/_authenticated/stock'
+      path: '/stock'
+      fullPath: '/stock'
+      preLoaderRoute: typeof AuthenticatedStockRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/traceability': {
+      id: '/_authenticated/traceability'
+      path: '/traceability'
+      fullPath: '/traceability'
+      preLoaderRoute: typeof AuthenticatedTraceabilityRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/udi-registration': {
+      id: '/_authenticated/udi-registration'
+      path: '/udi-registration'
+      fullPath: '/udi-registration'
+      preLoaderRoute: typeof AuthenticatedUdiRegistrationRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/vendors': {
+      id: '/_authenticated/vendors'
+      path: '/vendors'
+      fullPath: '/vendors'
+      preLoaderRoute: typeof AuthenticatedVendorsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/wastage': {
+      id: '/_authenticated/wastage'
+      path: '/wastage'
+      fullPath: '/wastage'
+      preLoaderRoute: typeof AuthenticatedWastageRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/equipment-detail/$id': {
@@ -791,33 +832,61 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedEquipmentDetailIdRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/stock-history/$type/$id': {
-      id: '/_authenticated/stock-history/$type/$id'
-      path: '/stock-history/$type/$id'
-      fullPath: '/stock-history/$type/$id'
-      preLoaderRoute: typeof AuthenticatedStockHistoryTypeIdRouteImport
+    '/_authenticated/equipment-edit/$id': {
+      id: '/_authenticated/equipment-edit/$id'
+      path: '/equipment-edit/$id'
+      fullPath: '/equipment-edit/$id'
+      preLoaderRoute: typeof AuthenticatedEquipmentEditIdRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/roles/training/new': {
-      id: '/_authenticated/roles/training/new'
-      path: '/new'
-      fullPath: '/roles/training/new'
-      preLoaderRoute: typeof AuthenticatedRolesTrainingNewRouteImport
-      parentRoute: typeof AuthenticatedRolesTrainingRoute
+    '/_authenticated/inspection-form/$batchId': {
+      id: '/_authenticated/inspection-form/$batchId'
+      path: '/inspection-form/$batchId'
+      fullPath: '/inspection-form/$batchId'
+      preLoaderRoute: typeof AuthenticatedInspectionFormBatchIdRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/roles/training/$id': {
-      id: '/_authenticated/roles/training/$id'
-      path: '/$id'
-      fullPath: '/roles/training/$id'
-      preLoaderRoute: typeof AuthenticatedRolesTrainingIdRouteImport
-      parentRoute: typeof AuthenticatedRolesTrainingRoute
+    '/_authenticated/product-inspection/$productId': {
+      id: '/_authenticated/product-inspection/$productId'
+      path: '/product-inspection/$productId'
+      fullPath: '/product-inspection/$productId'
+      preLoaderRoute: typeof AuthenticatedProductInspectionProductIdRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/roles/employees/new': {
-      id: '/_authenticated/roles/employees/new'
-      path: '/new'
-      fullPath: '/roles/employees/new'
-      preLoaderRoute: typeof AuthenticatedRolesEmployeesNewRouteImport
-      parentRoute: typeof AuthenticatedRolesEmployeesRoute
+    '/_authenticated/products-bom/$id': {
+      id: '/_authenticated/products-bom/$id'
+      path: '/products-bom/$id'
+      fullPath: '/products-bom/$id'
+      preLoaderRoute: typeof AuthenticatedProductsBomIdRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/roles/employees': {
+      id: '/_authenticated/roles/employees'
+      path: '/employees'
+      fullPath: '/roles/employees'
+      preLoaderRoute: typeof AuthenticatedRolesEmployeesRouteImport
+      parentRoute: typeof AuthenticatedRolesRoute
+    }
+    '/_authenticated/roles/training': {
+      id: '/_authenticated/roles/training'
+      path: '/training'
+      fullPath: '/roles/training'
+      preLoaderRoute: typeof AuthenticatedRolesTrainingRouteImport
+      parentRoute: typeof AuthenticatedRolesRoute
+    }
+    '/_authenticated/shipment-dispatch/$id': {
+      id: '/_authenticated/shipment-dispatch/$id'
+      path: '/shipment-dispatch/$id'
+      fullPath: '/shipment-dispatch/$id'
+      preLoaderRoute: typeof AuthenticatedShipmentDispatchIdRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/shipment/$id': {
+      id: '/_authenticated/shipment/$id'
+      path: '/shipment/$id'
+      fullPath: '/shipment/$id'
+      preLoaderRoute: typeof AuthenticatedShipmentIdRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/roles/employees/$id': {
       id: '/_authenticated/roles/employees/$id'
@@ -826,19 +895,40 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedRolesEmployeesIdRouteImport
       parentRoute: typeof AuthenticatedRolesEmployeesRoute
     }
-    '/_authenticated/roles/training/performance/$recordId': {
-      id: '/_authenticated/roles/training/performance/$recordId'
-      path: '/performance/$recordId'
-      fullPath: '/roles/training/performance/$recordId'
-      preLoaderRoute: typeof AuthenticatedRolesTrainingPerformanceRecordIdRouteImport
+    '/_authenticated/roles/employees/new': {
+      id: '/_authenticated/roles/employees/new'
+      path: '/new'
+      fullPath: '/roles/employees/new'
+      preLoaderRoute: typeof AuthenticatedRolesEmployeesNewRouteImport
+      parentRoute: typeof AuthenticatedRolesEmployeesRoute
+    }
+    '/_authenticated/roles/training/$id': {
+      id: '/_authenticated/roles/training/$id'
+      path: '/$id'
+      fullPath: '/roles/training/$id'
+      preLoaderRoute: typeof AuthenticatedRolesTrainingIdRouteImport
       parentRoute: typeof AuthenticatedRolesTrainingRoute
     }
-    '/_authenticated/roles/training/$id/performance': {
-      id: '/_authenticated/roles/training/$id/performance'
-      path: '/performance'
-      fullPath: '/roles/training/$id/performance'
-      preLoaderRoute: typeof AuthenticatedRolesTrainingIdPerformanceRouteImport
-      parentRoute: typeof AuthenticatedRolesTrainingIdRoute
+    '/_authenticated/roles/training/new': {
+      id: '/_authenticated/roles/training/new'
+      path: '/new'
+      fullPath: '/roles/training/new'
+      preLoaderRoute: typeof AuthenticatedRolesTrainingNewRouteImport
+      parentRoute: typeof AuthenticatedRolesTrainingRoute
+    }
+    '/_authenticated/stock-history/$type/$id': {
+      id: '/_authenticated/stock-history/$type/$id'
+      path: '/stock-history/$type/$id'
+      fullPath: '/stock-history/$type/$id'
+      preLoaderRoute: typeof AuthenticatedStockHistoryTypeIdRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/roles/employees/$id/edit': {
+      id: '/_authenticated/roles/employees/$id/edit'
+      path: '/edit'
+      fullPath: '/roles/employees/$id/edit'
+      preLoaderRoute: typeof AuthenticatedRolesEmployeesIdEditRouteImport
+      parentRoute: typeof AuthenticatedRolesEmployeesIdRoute
     }
     '/_authenticated/roles/training/$id/edit': {
       id: '/_authenticated/roles/training/$id/edit'
@@ -847,12 +937,19 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedRolesTrainingIdEditRouteImport
       parentRoute: typeof AuthenticatedRolesTrainingIdRoute
     }
-    '/_authenticated/roles/employees/$id/edit': {
-      id: '/_authenticated/roles/employees/$id/edit'
-      path: '/edit'
-      fullPath: '/roles/employees/$id/edit'
-      preLoaderRoute: typeof AuthenticatedRolesEmployeesIdEditRouteImport
-      parentRoute: typeof AuthenticatedRolesEmployeesIdRoute
+    '/_authenticated/roles/training/$id/performance': {
+      id: '/_authenticated/roles/training/$id/performance'
+      path: '/performance'
+      fullPath: '/roles/training/$id/performance'
+      preLoaderRoute: typeof AuthenticatedRolesTrainingIdPerformanceRouteImport
+      parentRoute: typeof AuthenticatedRolesTrainingIdRoute
+    }
+    '/_authenticated/roles/training/performance/$recordId': {
+      id: '/_authenticated/roles/training/performance/$recordId'
+      path: '/performance/$recordId'
+      fullPath: '/roles/training/performance/$recordId'
+      preLoaderRoute: typeof AuthenticatedRolesTrainingPerformanceRecordIdRouteImport
+      parentRoute: typeof AuthenticatedRolesTrainingRoute
     }
   }
 }
@@ -944,11 +1041,14 @@ const AuthenticatedRolesRouteWithChildren =
 interface AuthenticatedRouteRouteChildren {
   AuthenticatedAlertsRoute: typeof AuthenticatedAlertsRoute
   AuthenticatedBatchRecallRoute: typeof AuthenticatedBatchRecallRoute
+  AuthenticatedCustomersRoute: typeof AuthenticatedCustomersRoute
   AuthenticatedDashboardRoute: typeof AuthenticatedDashboardRoute
+  AuthenticatedDeliveryRoute: typeof AuthenticatedDeliveryRoute
   AuthenticatedEnquireSerialRoute: typeof AuthenticatedEnquireSerialRoute
   AuthenticatedEquipmentRoute: typeof AuthenticatedEquipmentRoute
   AuthenticatedEquipmentNewRoute: typeof AuthenticatedEquipmentNewRoute
   AuthenticatedInspectionFormTemplateRoute: typeof AuthenticatedInspectionFormTemplateRoute
+  AuthenticatedNewShipmentRoute: typeof AuthenticatedNewShipmentRoute
   AuthenticatedOtherItemsRoute: typeof AuthenticatedOtherItemsRoute
   AuthenticatedPartsRoute: typeof AuthenticatedPartsRoute
   AuthenticatedProductionRoute: typeof AuthenticatedProductionRoute
@@ -970,18 +1070,23 @@ interface AuthenticatedRouteRouteChildren {
   AuthenticatedInspectionFormBatchIdRoute: typeof AuthenticatedInspectionFormBatchIdRoute
   AuthenticatedProductInspectionProductIdRoute: typeof AuthenticatedProductInspectionProductIdRoute
   AuthenticatedProductsBomIdRoute: typeof AuthenticatedProductsBomIdRoute
+  AuthenticatedShipmentDispatchIdRoute: typeof AuthenticatedShipmentDispatchIdRoute
+  AuthenticatedShipmentIdRoute: typeof AuthenticatedShipmentIdRoute
   AuthenticatedStockHistoryTypeIdRoute: typeof AuthenticatedStockHistoryTypeIdRoute
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedAlertsRoute: AuthenticatedAlertsRoute,
   AuthenticatedBatchRecallRoute: AuthenticatedBatchRecallRoute,
+  AuthenticatedCustomersRoute: AuthenticatedCustomersRoute,
   AuthenticatedDashboardRoute: AuthenticatedDashboardRoute,
+  AuthenticatedDeliveryRoute: AuthenticatedDeliveryRoute,
   AuthenticatedEnquireSerialRoute: AuthenticatedEnquireSerialRoute,
   AuthenticatedEquipmentRoute: AuthenticatedEquipmentRoute,
   AuthenticatedEquipmentNewRoute: AuthenticatedEquipmentNewRoute,
   AuthenticatedInspectionFormTemplateRoute:
     AuthenticatedInspectionFormTemplateRoute,
+  AuthenticatedNewShipmentRoute: AuthenticatedNewShipmentRoute,
   AuthenticatedOtherItemsRoute: AuthenticatedOtherItemsRoute,
   AuthenticatedPartsRoute: AuthenticatedPartsRoute,
   AuthenticatedProductionRoute: AuthenticatedProductionRoute,
@@ -1005,6 +1110,8 @@ const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedProductInspectionProductIdRoute:
     AuthenticatedProductInspectionProductIdRoute,
   AuthenticatedProductsBomIdRoute: AuthenticatedProductsBomIdRoute,
+  AuthenticatedShipmentDispatchIdRoute: AuthenticatedShipmentDispatchIdRoute,
+  AuthenticatedShipmentIdRoute: AuthenticatedShipmentIdRoute,
   AuthenticatedStockHistoryTypeIdRoute: AuthenticatedStockHistoryTypeIdRoute,
 }
 
